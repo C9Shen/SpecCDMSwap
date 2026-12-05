@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Spec & CDM Swapper
+## Notes: Primary and Secondary spec swap buttons with configurable Cooldown Manager (CDM) profile switching for WoW Forever.
+## Author: Antigravity
+## Version: 1.0.0
+## SavedVariablesPerCharacter: SpecCDMSwapDB
+
+SpecCDMSwap.lua
