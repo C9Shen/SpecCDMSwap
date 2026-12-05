@@ -17,11 +17,7 @@ A lightweight World of Warcraft addon for **WoW Forever** (Interface `16001`) th
 ## Installation
 
 1. Download or clone this repository.
-2. Copy the `SpecCDMSwap` folder into your World of Warcraft `Interface\AddOns\` directory so the path looks like:
-   ```text
-   Interface\AddOns\SpecCDMSwap\SpecCDMSwap.toc
-   Interface\AddOns\SpecCDMSwap\SpecCDMSwap.lua
-   ```
+2. Copy the `SpecCDMSwap` folder and its contents into your World of Warcraft `Interface\AddOns\` directory.
 3. Restart the game or run `/reload` if already logged in.
 
 ## Slash Commands
